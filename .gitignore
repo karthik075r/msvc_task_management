@@ -47,6 +47,7 @@ build/Release
 # Dependency directories
 node_modules/
 jspm_packages/
+certs/
 
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
@@ -162,3 +163,13 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+/generated/prisma
+/.agents/*
+
+.gemini/*
+.claude/*
+.windsurf/*
+
+#dbadmin Password_09
+  

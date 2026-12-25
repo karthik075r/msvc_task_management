@@ -21,7 +21,6 @@
   },
   "homepage": "https://github.com/karthik075r/msvc_task_management#readme",
   "dependencies": {
-    "@prisma/client": "^7.10.1",
     "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
@@ -29,6 +28,7 @@
     "express-rate-limit": "^8.7.6",
     "helmet": "^9.0.0",
     "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.27.0",
     "pino": "^10.4.0",
     "pino-http": "^11.0.0",
     "zod": "^4.6.7"
@@ -40,7 +40,6 @@
     "@types/jsonwebtoken": "^9.0.10",
     "@types/node": "^26.6.12",
     "@types/pino-http": "^5.8.4",
-    "prisma": "^8.0.1",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3"
   }
