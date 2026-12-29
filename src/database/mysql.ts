@@ -1,5 +1,4 @@
 import mysql from "mysql2/promise";
-import fs from "node:fs";
 import { env } from "../config/env";
 
 export const pool = mysql.createPool({
@@ -12,13 +11,4 @@ export const pool = mysql.createPool({
   waitForConnections: true,
   connectionLimit: 10,
   queueLimit: 0,
-
-  ...(env.DATABASE_SSL_CA
-    ? {
-        ssl: {
-          ca: fs.readFileSync(env.DATABASE_SSL_CA, "utf8"),
-          rejectUnauthorized: true,
-        },
-      }
-    : {}),
 });
